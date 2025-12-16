@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vintage Vision | Admin</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+<body>
+
+    <nav>
+        <div class="logo">vintage vision - Admin</div>
+        <div class="nav-buttons">
+            <a href="index.html"><button>Back to Home</button></a>
+            <a href="admin.html"><button class="active">Settings</button></a>
+        </div>
+    </nav>
+
+    <section id="admin-panel" >
+        <div class="admin-form">
+            <h3>Add or edit the product</h3>
+            <input type="text" id="p-name" placeholder="product name">
+            <input type="number" id="p-price" placeholder="price">
+            <select id="p-category">
+                <option value="electronics">electronics</option>
+                <option value="clothes">clothes</option>
+                <option value="accessories">accessories</option>
+            </select>
+            <input type="text" id="p-image" placeholder="img url">
+            <input type="hidden" id="p-id">
+            <button class="btn-add" onclick="saveProduct()">save Product</button>
+        </div>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>img</th>
+                    <th>name</th>
+                    <th>category</th>
+                    <th>price</th>
+                    <th>actions</th>
+                </tr>
+            </thead>
+            <tbody id="admin-table-body"></tbody>
+        </table>
+    </section>
+
+    <script src="./assets/js/main.js"></script>
+</body>
+</html>
